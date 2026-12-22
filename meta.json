@@ -1,0 +1,77 @@
+{
+ "scope": "flow",
+ "today": {
+  "text": "the Meta ads promise 2 months at 4,99 lei a month and open the title's page on voxa.ro, which leads with “Gratuit 7 zile!”",
+  "source": "their live Meta ads and voxa.ro; no recording of the app"
+ },
+ "flows": [
+  {
+   "channel": "Meta",
+   "headline": "Your holiday offer is here",
+   "paywall_opens_on": "Monthly, 4,99 lei a month for 2 months",
+   "note": "opens on 1984 - rezumat, already playing"
+  },
+  {
+   "channel": "Meta",
+   "headline": "Read it now on Voxa",
+   "paywall_opens_on": "Monthly, side by side with Yearly",
+   "note": "opens Metoda GTD on page 1 of 3"
+  },
+  {
+   "channel": "Google",
+   "headline": "Relax with a captivating story",
+   "paywall_opens_on": "Yearly, 7 days free",
+   "note": "a past ad from July 2026; sleep mode set before the price"
+  }
+ ],
+ "prices": {
+  "monthly": "49,99 lei",
+  "yearly": "299,99 lei",
+  "trial": "7 days",
+  "basic": "24,99 lei",
+  "offer": "4,99 lei a month for the first 2 months",
+  "source": "Romanian App Store listing; voxa.ro; live Meta ads"
+ },
+ "asks": [
+  "What do you want to listen to after 1984?",
+  "What do you read most?",
+  "When do you listen?"
+ ],
+ "paywall": {
+  "headline": "The rest of 1984, at the holiday price",
+  "uses_answers": false
+ },
+ "rebuild": "the app opens on the title from the ad, lets them start it, and keeps the ad's 4,99 lei on the paywall",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Open on the title from the ad",
+   "screen": "First win",
+   "outcome": "CR +10–20%"
+  },
+  {
+   "n": 2,
+   "title": "Carry the holiday price onto the paywall",
+   "screen": "Paywall",
+   "outcome": "CR +10–15%"
+  },
+  {
+   "n": 3,
+   "title": "Put the year next to the month",
+   "screen": "Paywall",
+   "outcome": "ARPU +10–15%"
+  },
+  {
+   "n": 4,
+   "title": "Ask one question that picks the next title",
+   "screen": "One question",
+   "outcome": "CR +5–10%"
+  },
+  {
+   "n": 5,
+   "title": "Offer Basic to listeners who close",
+   "screen": "If they close",
+   "outcome": "CR +3–8%"
+  }
+ ]
+}
